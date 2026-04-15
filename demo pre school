@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Little Blossoms Academy | India ka Sabse Bharosemand Pre-School</title>
+    <meta name="description" content="Safe, playful, and value-driven environment for your child's first steps.">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        tealBlue: '#008080',
+                        saffron: '#FF9933',
+                        sunshineYellow: '#FFD700',
+                        offWhite: '#FDFCF8',
+                    },
+                    borderRadius: {
+                        '3xl': '24px',
+                    },
+                    fontFamily: {
+                        sans: ['Montserrat', 'sans-serif'],
+                        heading: ['Poppins', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        .glass-nav {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+        }
+        .blob {
+            position: absolute;
+            z-index: -1;
+            filter: blur(40px);
+            opacity: 0.4;
+        }
+        .lift-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+    </style>
+</head>
+<body class="bg-offWhite text-gray-800 font-sans overflow-x-hidden">
+
+    <!-- Loading State Placeholder -->
+    <div id="loader" class="fixed inset-0 z-[100] bg-white flex flex-col items-center justify-center transition-opacity duration-500">
+        <div class="w-24 h-24 border-4 border-sunshineYellow border-t-tealBlue rounded-full animate-spin"></div>
+        <p class="mt-4 font-heading text-tealBlue font-bold italic">Chalo School Chalein...</p>
+    </div>
+
+    <!-- Navigation Bar -->
+    <nav class="glass-nav fixed w-full z-50 px-6 py-4 flex justify-between items-center">
+        <div class="flex items-center gap-2">
+            <div class="bg-tealBlue p-2 rounded-lg">
+                <span class="text-white font-heading font-black text-xl">LB</span>
+            </div>
+            <span class="font-heading font-bold text-tealBlue text-xl hidden md:block">Little Blossoms Academy</span>
+        </div>
+        
+        <div class="hidden md:flex gap-8 font-medium text-gray-600">
+            <a href="#hero" class="hover:text-saffron transition">Home</a>
+            <a href="#programs" class="hover:text-saffron transition">Programs</a>
+            <a href="#why-us" class="hover:text-saffron transition">About Us</a>
+            <a href="#contact" class="hover:text-saffron transition">Contact</a>
+        </div>
+
+        <button class="bg-saffron text-white px-6 py-2.5 rounded-full font-bold hover:scale-105 transition-transform shadow-lg">
+            Join Now
+        </button>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="relative pt-32 pb-20 px-6 overflow-hidden">
+        <!-- Background Blobs -->
+        <div class="blob bg-saffron w-64 h-64 top-20 -left-20 rounded-full"></div>
+        <div class="blob bg-tealBlue w-96 h-96 -bottom-20 -right-20 rounded-full"></div>
+
+        <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+            <div data-aos="fade-right">
+                <span class="bg-sunshineYellow/20 text-saffron px-4 py-1 rounded-full text-sm font-bold tracking-wide uppercase">Admission Open 2024-25</span>
+                <h1 class="font-heading text-5xl md:text-6xl font-extrabold text-tealBlue mt-6 leading-tight">
+                    India ka Sabse <br><span class="text-saffron text-6xl md:text-7xl">Bharosemand</span> <br>Pre-School
+                </h1>
+                <p class="text-lg text-gray-600 mt-6 max-w-md">
+                    <span class="italic font-semibold text-tealBlue">"Jahan Bachpan Muskurata Hai."</span> We provide a safe, playful, and value-driven environment for your child's first steps.
+                </p>
+                <div class="flex gap-4 mt-10">
+                    <button class="bg-tealBlue text-white px-8 py-4 rounded-3xl font-bold shadow-xl hover:bg-opacity-90 transition">Apply Now</button>
+                    <button class="bg-white border-2 border-tealBlue text-tealBlue px-8 py-4 rounded-3xl font-bold hover:bg-tealBlue/5 transition">Virtual Tour</button>
+                </div>
+            </div>
+            <div class="relative" data-aos="zoom-in">
+                <!-- Main Image -->
+                <div class="rounded-3xl overflow-hidden shadow-2xl rotate-2 hover:rotate-0 transition-transform duration-500">
+                    <img src="https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?auto=format&fit=crop&q=80&w=800" alt="Happy Indian Children" class="w-full h-auto">
+                </div>
+                <!-- Decorative Elements -->
+                <div class="absolute -bottom-6 -left-6 bg-white p-4 rounded-2xl shadow-xl animate-bounce">
+                    <p class="text-3xl">🌼</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Programs Grid -->
+    <section id="programs" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="font-heading text-4xl font-bold text-tealBlue" data-aos="fade-up">Our Learning Wings</h2>
+                <div class="w-24 h-1.5 bg-sunshineYellow mx-auto mt-4 rounded-full"></div>
+            </div>
+
+            <div class="grid md:grid-cols-4 gap-8">
+                <!-- Program Card 1 -->
+                <div class="lift-card p-8 bg-offWhite rounded-3xl border-b-4 border-tealBlue transition-all duration-300" data-aos="fade-up" data-aos-delay="100">
+                    <div class="text-4xl mb-4">🧸</div>
+                    <h3 class="font-heading font-bold text-xl mb-2">Playgroup</h3>
+                    <p class="text-sm text-gray-500 mb-4">(1.5 - 2.5 Years)</p>
+                    <p class="text-gray-600 text-sm">Focusing on sensory play, motor skills, and creative exploration.</p>
+                </div>
+
+                <!-- Program Card 2 -->
+                <div class="lift-card p-8 bg-offWhite rounded-3xl border-b-4 border-saffron transition-all duration-300" data-aos="fade-up" data-aos-delay="200">
+                    <div class="text-4xl mb-4">🎨</div>
+                    <h3 class="font-heading font-bold text-xl mb-2">Nursery</h3>
+                    <p class="text-sm text-gray-500 mb-4">(2.5 - 3.5 Years)</p>
+                    <p class="text-gray-600 text-sm">Nurturing creative arts, language foundation, and social interaction.</p>
+                </div>
+
+                <!-- Program Card 3 -->
+                <div class="lift-card p-8 bg-offWhite rounded-3xl border-b-4 border-sunshineYellow transition-all duration-300" data-aos="fade-up" data-aos-delay="300">
+                    <div class="text-4xl mb-4">✍️</div>
+                    <h3 class="font-heading font-bold text-xl mb-2">Euro Junior</h3>
+                    <p class="text-sm text-gray-500 mb-4">(3.5 - 4.5 Years)</p>
+                    <p class="text-gray-600 text-sm">Introduction to pre-math concepts and basic cursive writing skills.</p>
+                </div>
+
+                <!-- Program Card 4 -->
+                <div class="lift-card p-8 bg-offWhite rounded-3xl border-b-4 border-tealBlue transition-all duration-300" data-aos="fade-up" data-aos-delay="400">
+                    <div class="text-4xl mb-4">🚀</div>
+                    <h3 class="font-heading font-bold text-xl mb-2">Euro Senior</h3>
+                    <p class="text-sm text-gray-500 mb-4">(4.5 - 5.5 Years)</p>
+                    <p class="text-gray-600 text-sm">Developing logical reasoning and full primary school readiness.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section id="why-us" class="py-24 bg-tealBlue text-white">
+        <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-4 gap-12 text-center">
+            <div data-aos="zoom-in">
+                <div class="w-20 h-20 bg-white/10 rounded-full flex items-center justify-center mx-auto mb-6 text-3xl">📹</div>
+                <h4 class="font-heading font-bold text-lg">CCTV Secured</h4>
+                <p class="text-tealBlue-100 text-sm mt-2">Live monitoring for peace of mind.</p>
+            </div>
+            <div data-aos="zoom-in" data-aos-delay="100">
+                <div class="w-20 h-20 bg-white/10 rounded-full flex items-center justify-center mx-auto mb-6 text-3xl">👩‍🏫</div>
+                <h4 class="font-heading font-bold text-lg">Motherly Care</h4>
+                <p class="text-tealBlue-100 text-sm mt-2">Highly trained, compassionate staff.</p>
+            </div>
+            <div data-aos="zoom-in" data-aos-delay="200">
+                <div class="w-20 h-20 bg-white/10 rounded-full flex items-center justify-center mx-auto mb-6 text-3xl">🍎</div>
+                <h4 class="font-heading font-bold text-lg">Healthy Meals</h4>
+                <p class="text-tealBlue-100 text-sm mt-2">Nutritious, child-friendly diet.</p>
+            </div>
+            <div data-aos="zoom-in" data-aos-delay="300">
+                <div class="w-20 h-20 bg-white/10 rounded-full flex items-center justify-center mx-auto mb-6 text-3xl">🪔</div>
+                <h4 class="font-heading font-bold text-lg">Indian Values</h4>
+                <p class="text-tealBlue-100 text-sm mt-2">Sanskar & Festival celebrations.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="py-24 bg-offWhite">
+        <div class="max-w-4xl mx-auto px-6 text-center">
+            <h2 class="font-heading text-4xl font-bold text-tealBlue mb-12">Parents Love Us</h2>
+            <div class="bg-white p-10 rounded-3xl shadow-xl relative" data-aos="fade-up">
+                <span class="text-6xl text-sunshineYellow absolute -top-4 -left-4">“</span>
+                <p class="text-xl text-gray-600 italic leading-relaxed">
+                    Little Blossoms Academy is truly the best. My daughter looks forward to school every day. The balance between Indian values and modern education is perfect.
+                </p>
+                <div class="mt-8">
+                    <p class="font-bold text-tealBlue text-lg">Sneha Sharma</p>
+                    <p class="text-sm text-gray-500">Bangalore, Karnataka</p>
+                    <div class="flex justify-center mt-2 text-sunshineYellow">
+                        ★★★★★
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="bg-white border-t border-gray-100 pt-20 pb-10 px-6">
+        <div class="max-w-7xl mx-auto grid md:grid-cols-4 gap-12">
+            <div>
+                <h3 class="font-heading font-bold text-2xl text-tealBlue mb-6">Little Blossoms Academy</h3>
+                <p class="text-gray-500 leading-relaxed">Nurturing the leaders of tomorrow with love, care, and traditional Indian values.</p>
+            </div>
+            <div>
+                <h4 class="font-heading font-bold mb-6">Contact Us</h4>
+                <p class="text-gray-500">Sector 62, Noida, UP<br>India - 201301</p>
+                <p class="text-gray-500 mt-2">+91 98765 43210</p>
+            </div>
+            <div>
+                <h4 class="font-heading font-bold mb-6">Quick Links</h4>
+                <ul class="text-gray-500 space-y-3">
+                    <li><a href="#" class="hover:text-saffron">Virtual Tour</a></li>
+                    <li><a href="#" class="hover:text-saffron">Curriculum</a></li>
+                    <li><a href="#" class="hover:text-saffron">Career</a></li>
+                    <li><a href="#" class="hover:text-saffron">FAQ</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="font-heading font-bold mb-6">Newsletter</h4>
+                <div class="flex">
+                    <input type="email" placeholder="Email Address" class="bg-offWhite p-3 rounded-l-xl w-full outline-none focus:ring-1 ring-tealBlue">
+                    <button class="bg-tealBlue text-white p-3 rounded-r-xl">Go</button>
+                </div>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto border-t border-gray-100 mt-16 pt-8 text-center text-gray-400 text-sm">
+            &copy; 2024 Little Blossoms Academy. All rights reserved.
+        </div>
+    </footer>
+
+    <!-- AOS Script -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        // Initialize Animations
+        AOS.init({
+            duration: 1000,
+            once: true,
+        });
+
+        // Hide Loader
+        window.addEventListener('load', () => {
+            const loader = document.getElementById('loader');
+            loader.style.opacity = '0';
+            setTimeout(() => {
+                loader.style.display = 'none';
+            }, 500);
+        });
+    </script>
+</body>
+</html>
